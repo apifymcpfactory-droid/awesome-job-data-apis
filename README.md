@@ -62,13 +62,14 @@ Most tech companies host their careers page on an ATS that exposes a public JSON
 
 - [Career Site Jobs Scraper](https://apify.com/mistlike_potato/career-site-jobs-scraper): jobs from 34,000+ company boards on Greenhouse, Lever, Ashby, SmartRecruiters and more in one run, with an "only new jobs" mode.
 - [Remote Jobs Aggregator](https://apify.com/mistlike_potato/remote-jobs-aggregator): Remote OK, We Work Remotely, Himalayas and Remotive merged and deduplicated, with attribution fields.
+- [The Ultimate Jobs App](https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo): run a free 90-day simulation on a fictional nursing board. See what happens when a paid job is replaced or a feed fails. Live jobs require a paid Apify plan.
 - [job-board-starter](https://github.com/prostyropor-star/job-board-starter): minimal Node script that turns job data into a static job board page.
 
 ## Tips
 
 - **Be polite**: cache responses, add a delay between requests, set a descriptive User-Agent.
 - **Respect terms**: several feeds require attribution or forbid redistribution to aggregators (see the Terms column).
-- **Deduplicate**: the same job often appears on several boards. Company + title + location is a good key.
+- **Deduplicate**: use the source and its job ID when available. Two nursing jobs at the same hospital can share a title and location but cover different shifts. Use those fields to flag possible matches for review.
 - **Track new jobs only**: store job IDs between runs, so alerts contain only new postings.
 
 ## License
